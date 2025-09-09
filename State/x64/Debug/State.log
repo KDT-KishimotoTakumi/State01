@@ -1,0 +1,111 @@
+﻿  Main.cpp
+C:\Users\com\source\repos\State\MainMenu.h(3,10): error C2001: 定数が 2 行目に続いています。
+  (ソース ファイル 'Main.cpp' をコンパイルしています)
+  
+C:\Users\com\source\repos\State\MainMenu.h(6,30): error C2504: 'GameState': 定義されていない基底クラスが宣言されています。
+  (ソース ファイル 'Main.cpp' をコンパイルしています)
+  
+C:\Users\com\source\repos\State\MainMenu.h(11,15): error C2061: 構文エラー: 識別子 'GameManager'
+  (ソース ファイル 'Main.cpp' をコンパイルしています)
+  
+C:\Users\com\source\repos\State\MainMenu.h(15,16): error C2061: 構文エラー: 識別子 'GameManager'
+  (ソース ファイル 'Main.cpp' をコンパイルしています)
+  
+C:\Users\com\source\repos\State\MainMenu.h(21,14): error C2061: 構文エラー: 識別子 'GameManager'
+  (ソース ファイル 'Main.cpp' をコンパイルしています)
+  
+C:\Users\com\source\repos\State\MainMenu.h(16,7): error C2653: 'ConsoleInput': 識別子がクラス名でも名前空間名でもありません。
+  (ソース ファイル 'Main.cpp' をコンパイルしています)
+  
+C:\Users\com\source\repos\State\MainMenu.h(16,21): error C2065: 'GetString': 定義されていない識別子です。
+  (ソース ファイル 'Main.cpp' をコンパイルしています)
+  
+C:\Users\com\source\repos\State\MainMenu.h(17,4): error C2065: 'manager': 定義されていない識別子です。
+  (ソース ファイル 'Main.cpp' をコンパイルしています)
+  
+C:\Users\com\source\repos\State\MainMenu.h(17,42): error C2065: 'InGamestate': 定義されていない識別子です。
+  (ソース ファイル 'Main.cpp' をコンパイルしています)
+  
+C:\Users\com\source\repos\State\MainMenu.h(17,30): error C2672: 'std::make_unique': 一致するオーバーロードされた関数が見つかりませんでした。
+  (ソース ファイル 'Main.cpp' をコンパイルしています)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\include\memory(3604,6):
+      'void std::make_unique(_Types ...)' の可能性があります
+          C:\Users\com\source\repos\State\MainMenu.h(17,42):
+          'std::make_unique': テンプレート 引数が '_Ty' に対して無効です。型が必要です
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\include\memory(3598,57):
+      または 'std::unique_ptr<_Ty,std::default_delete<_Ty>> std::make_unique(const size_t)'
+          C:\Users\com\source\repos\State\MainMenu.h(17,42):
+          'std::make_unique': テンプレート 引数が '_Ty' に対して無効です。型が必要です
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\include\memory(3593,57):
+      または 'std::unique_ptr<_Ty,std::default_delete<_Ty>> std::make_unique(_Types ...)'
+          C:\Users\com\source\repos\State\MainMenu.h(17,42):
+          'std::make_unique': テンプレート 引数が '_Ty' に対して無効です。型が必要です
+  
+C:\Users\com\source\repos\State\Result.h(6,28): error C2504: 'GameState': 定義されていない基底クラスが宣言されています。
+  (ソース ファイル 'Main.cpp' をコンパイルしています)
+  
+C:\Users\com\source\repos\State\Result.h(11,15): error C2061: 構文エラー: 識別子 'GameManager'
+  (ソース ファイル 'Main.cpp' をコンパイルしています)
+  
+C:\Users\com\source\repos\State\Result.h(15,16): error C2061: 構文エラー: 識別子 'GameManager'
+  (ソース ファイル 'Main.cpp' をコンパイルしています)
+  
+C:\Users\com\source\repos\State\Result.h(21,14): error C2061: 構文エラー: 識別子 'GameManager'
+  (ソース ファイル 'Main.cpp' をコンパイルしています)
+  
+C:\Users\com\source\repos\State\Result.h(16,7): error C2653: 'ConsoleInput': 識別子がクラス名でも名前空間名でもありません。
+  (ソース ファイル 'Main.cpp' をコンパイルしています)
+  
+C:\Users\com\source\repos\State\Result.h(16,21): error C2065: 'GetString': 定義されていない識別子です。
+  (ソース ファイル 'Main.cpp' をコンパイルしています)
+  
+C:\Users\com\source\repos\State\InGame.h(7,28): error C2504: 'GameState': 定義されていない基底クラスが宣言されています。
+  (ソース ファイル 'Main.cpp' をコンパイルしています)
+  
+C:\Users\com\source\repos\State\InGame.h(12,15): error C2061: 構文エラー: 識別子 'GameManager'
+  (ソース ファイル 'Main.cpp' をコンパイルしています)
+  
+C:\Users\com\source\repos\State\InGame.h(16,16): error C2061: 構文エラー: 識別子 'GameManager'
+  (ソース ファイル 'Main.cpp' をコンパイルしています)
+  
+C:\Users\com\source\repos\State\InGame.h(22,14): error C2061: 構文エラー: 識別子 'GameManager'
+  (ソース ファイル 'Main.cpp' をコンパイルしています)
+  
+C:\Users\com\source\repos\State\InGame.h(17,7): error C2653: 'ConsoleInput': 識別子がクラス名でも名前空間名でもありません。
+  (ソース ファイル 'Main.cpp' をコンパイルしています)
+  
+C:\Users\com\source\repos\State\InGame.h(17,21): error C2065: 'GetString': 定義されていない識別子です。
+  (ソース ファイル 'Main.cpp' をコンパイルしています)
+  
+C:\Users\com\source\repos\State\InGame.h(18,4): error C2065: 'manager': 定義されていない識別子です。
+  (ソース ファイル 'Main.cpp' をコンパイルしています)
+  
+C:\Users\com\source\repos\State\TitleState.h(6,27): error C2504: 'GameState': 定義されていない基底クラスが宣言されています。
+  (ソース ファイル 'Main.cpp' をコンパイルしています)
+  
+C:\Users\com\source\repos\State\TitleState.h(11,15): error C2061: 構文エラー: 識別子 'GameManager'
+  (ソース ファイル 'Main.cpp' をコンパイルしています)
+  
+C:\Users\com\source\repos\State\TitleState.h(15,16): error C2061: 構文エラー: 識別子 'GameManager'
+  (ソース ファイル 'Main.cpp' をコンパイルしています)
+  
+C:\Users\com\source\repos\State\TitleState.h(21,14): error C2061: 構文エラー: 識別子 'GameManager'
+  (ソース ファイル 'Main.cpp' をコンパイルしています)
+  
+C:\Users\com\source\repos\State\TitleState.h(16,7): error C2653: 'ConsoleInput': 識別子がクラス名でも名前空間名でもありません。
+  (ソース ファイル 'Main.cpp' をコンパイルしています)
+  
+C:\Users\com\source\repos\State\TitleState.h(16,21): error C2065: 'GetString': 定義されていない識別子です。
+  (ソース ファイル 'Main.cpp' をコンパイルしています)
+  
+C:\Users\com\source\repos\State\TitleState.h(17,4): error C2065: 'manager': 定義されていない識別子です。
+  (ソース ファイル 'Main.cpp' をコンパイルしています)
+  
+C:\Users\com\source\repos\State\Main.cpp(11,11): error C2664: 'void GameManager::ChangeState(std::unique_ptr<GameState,std::default_delete<GameState>>)': 引数 1 を 'std::unique_ptr<TitleState,std::default_delete<TitleState>>' から 'std::unique_ptr<GameState,std::default_delete<GameState>>' へ変換できません。
+      C:\Users\com\source\repos\State\Main.cpp(11,51):
+      この変換を実行可能なユーザー定義変換演算子がないか、または演算子を呼び出せません。
+      C:\Users\com\source\repos\State\GameState.h(39,7):
+      'GameManager::ChangeState' の宣言を確認してください
+      C:\Users\com\source\repos\State\Main.cpp(11,11):
+      引数リスト '(std::unique_ptr<TitleState,std::default_delete<TitleState>>)' を一致させようとしているとき
+  
